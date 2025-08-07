@@ -1,0 +1,13 @@
+﻿{
+  "displayName": "Auto id",
+  "description": "",
+  "dependencies": {
+  },
+  "name": "com.xacce.autoid",
+  "author": {
+    "name": "Xacce"
+  },
+  "unity": "6000.0",
+  "unityRelease": "0f1",
+  "version": "0.0.1"
+}
